@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDEs
+.vscode/
+.idea/
+
+# Build files
+build/
+dist/
+*.spec
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+# Optional: Ignore uploaded files if your app stores them locally
+uploads/
+
+# Optional: Ignore real application data
+# Uncomment these if you don't want to upload real data
+# data/users.json
+# data/students.json
+# data/fees.json
+# data/attendance.json

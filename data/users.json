@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "name": "Super Admin",
+        "username": "superadmin",
+        "role": "Super Admin",
+        "active": true,
+        "password_hash": "$2b$12$R7k2e2TE6ZJibAoCcyKGReadGKGGOQ2AIkS/SXXd1LNjT/4hZtGNi"
+    },
+    {
+        "id": 2,
+        "name": "Admin",
+        "username": "admin1",
+        "role": "Admin",
+        "active": true,
+        "password_hash": "$2b$12$R7k2e2TE6ZJibAoCcyKGReadGKGGOQ2AIkS/SXXd1LNjT/4hZtGNi"
+    },
+    {
+        "id": 3,
+        "name": "Teacher Rahul",
+        "username": "teacher1",
+        "role": "Teacher",
+        "active": true,
+        "password_hash": "$2b$12$R7k2e2TE6ZJibAoCcyKGReadGKGGOQ2AIkS/SXXd1LNjT/4hZtGNi"
+    }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "id": "USR_001",
+    "name": "Super Admin",
+    "username": "admin",
+    "password_hash": "",
+    "role": "super_admin",
+    "active": true
+  }
+]

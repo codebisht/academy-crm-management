@@ -1,0 +1,227 @@
+[
+    {
+        "student_id": "STU_001",
+        "student_name": "Anshul Bisht",
+        "date": "2026-06-17",
+        "status": "Present"
+    },
+    {
+        "student_id": "STU_002",
+        "student_name": "Deepak Kumar",
+        "date": "2026-06-17",
+        "status": "Present"
+    },
+    {
+        "student_id": "STU_002",
+        "student_name": "Deepak Kumar",
+        "date": "2026-06-17",
+        "status": "Late"
+    },
+    {
+        "student_id": "STU_004",
+        "student_name": "Shubham Gupta",
+        "date": "2026-06-17",
+        "status": "Late"
+    },
+    {
+        "student_id": "STU_001",
+        "student_name": "Anshul Bisht",
+        "date": "2026-06-18",
+        "status": "Present"
+    },
+    {
+        "student_id": "STU_002",
+        "student_name": "Deepak Kumar",
+        "date": "2026-06-18",
+        "status": "Present"
+    },
+    {
+        "student_id": "STU_003",
+        "student_name": "Abhijeet Singh",
+        "date": "2026-06-18",
+        "status": "Present"
+    },
+    {
+        "student_id": "STU_004",
+        "student_name": "Shubham Gupta",
+        "date": "2026-06-18",
+        "status": "Present"
+    },
+    {
+        "student_id": "STU_005",
+        "student_name": "Guarav Bisht",
+        "date": "2026-06-18",
+        "status": "Present"
+    },
+    {
+        "student_id": "STU_006",
+        "student_name": "Sahil Gupta",
+        "date": "2026-06-18",
+        "status": "Present"
+    },
+    {
+        "student_id": "STU_001",
+        "student_name": "Anshul Bisht",
+        "date": "2026-06-19",
+        "status": "Present"
+    },
+    {
+        "student_id": "STU_002",
+        "student_name": "Deepak Kumar",
+        "date": "2026-06-19",
+        "status": "Absent"
+    },
+    {
+        "student_id": "STU_001",
+        "student_name": "Anshul Bisht",
+        "date": "2026-06-22",
+        "status": "Present"
+    },
+    {
+        "student_id": "STU_002",
+        "student_name": "Deepak Kumar",
+        "date": "2026-06-22",
+        "status": "Present"
+    },
+    {
+        "student_id": "STU_003",
+        "student_name": "Abhijeet Singh",
+        "date": "2026-06-22",
+        "status": "Absent"
+    },
+    {
+        "student_id": "STU_004",
+        "student_name": "Shubham Gupta",
+        "date": "2026-06-22",
+        "status": "Late"
+    },
+    {
+        "student_id": "STU_005",
+        "student_name": "Guarav Bisht",
+        "date": "2026-06-22",
+        "status": "Present"
+    },
+    {
+        "student_id": "STU_006",
+        "student_name": "Sahil Gupta",
+        "date": "2026-06-22",
+        "status": "Present"
+    },
+    {
+        "student_id": "STU_001",
+        "student_name": "Anshul Bisht",
+        "course": "Python",
+        "batch": "1st",
+        "date": "2026-06-23",
+        "time": "21:33",
+        "status": "Present"
+    },
+    {
+        "student_id": "STU_001",
+        "student_name": "Anshul Bisht",
+        "course": "Python",
+        "batch": "1st",
+        "date": "2026-06-24",
+        "time": "11:46",
+        "status": "Present"
+    },
+    {
+        "student_id": "STU_002",
+        "student_name": "Deepak Kumar",
+        "course": "Python",
+        "batch": "Morning",
+        "date": "2026-06-24",
+        "time": "11:46",
+        "status": "Present"
+    },
+    {
+        "student_id": "STU_003",
+        "student_name": "Abhijeet Singh",
+        "course": "Python",
+        "batch": "Morning",
+        "date": "2026-06-24",
+        "time": "11:46",
+        "status": "Present"
+    },
+    {
+        "student_id": "STU_004",
+        "student_name": "Shubham Gupta",
+        "course": "Django Python",
+        "batch": "Evening",
+        "date": "2026-06-24",
+        "time": "11:46",
+        "status": "Present"
+    },
+    {
+        "student_id": "STU_005",
+        "student_name": "Guarav Bisht",
+        "course": "Digital Marketing",
+        "batch": "Afternoon",
+        "date": "2026-06-24",
+        "time": "11:46",
+        "status": "Present"
+    },
+    {
+        "student_id": "STU_006",
+        "student_name": "Sahil Gupta",
+        "course": "Software Development",
+        "batch": "Morning",
+        "date": "2026-06-24",
+        "time": "11:46",
+        "status": "Present"
+    },
+    {
+        "student_id": "STU_001",
+        "student_name": "Anshul Bisht",
+        "course": "Python",
+        "batch": "1st",
+        "date": "2026-06-25",
+        "time": "09:09",
+        "status": "Present"
+    },
+    {
+        "student_id": "STU_002",
+        "student_name": "Deepak Kumar",
+        "course": "Python",
+        "batch": "1st",
+        "date": "2026-06-25",
+        "time": "09:09",
+        "status": "Present"
+    },
+    {
+        "student_id": "STU_003",
+        "student_name": "Abhijeet Singh",
+        "course": "MERN Stack",
+        "batch": "2nd",
+        "date": "2026-06-25",
+        "time": "09:09",
+        "status": "Present"
+    },
+    {
+        "student_id": "STU_004",
+        "student_name": "Shubham Gupta",
+        "course": "Python",
+        "batch": "2nd",
+        "date": "2026-06-25",
+        "time": "09:09",
+        "status": "Present"
+    },
+    {
+        "student_id": "STU_005",
+        "student_name": "Guarav Bisht",
+        "course": "Python",
+        "batch": "1st",
+        "date": "2026-06-25",
+        "time": "09:09",
+        "status": "Present"
+    },
+    {
+        "student_id": "STU_006",
+        "student_name": "Sahil Gupta",
+        "course": "MERN Stack",
+        "batch": "2nd",
+        "date": "2026-06-25",
+        "time": "09:09",
+        "status": "Present"
+    }
+]

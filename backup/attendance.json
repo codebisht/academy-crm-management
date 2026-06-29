@@ -1,0 +1,26 @@
+[
+    {
+        "student_id": "STU_001",
+        "student_name": "Anshul Bisht",
+        "date": "2026-06-17",
+        "status": "Present"
+    },
+    {
+        "student_id": "STU_002",
+        "student_name": "Deepak Kumar",
+        "date": "2026-06-17",
+        "status": "Present"
+    },
+    {
+        "student_id": "STU_002",
+        "student_name": "Deepak Kumar",
+        "date": "2026-06-17",
+        "status": "Late"
+    },
+    {
+        "student_id": "STU_004",
+        "student_name": "Shubham Gupta",
+        "date": "2026-06-17",
+        "status": "Late"
+    }
+]

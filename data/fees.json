@@ -1,0 +1,90 @@
+[
+    {
+        "student_id": "STU_001",
+        "student_name": "Anshul Bisht",
+        "payment_date": "2026-06-12",
+        "amount_paid": 12000.0,
+        "payment_mode": "UPI",
+        "months_covered": [
+            "Current Month"
+        ],
+        "status": "Paid"
+    },
+    {
+        "student_id": "STU_002",
+        "student_name": "John Doe",
+        "payment_date": "2026-06-12",
+        "amount_paid": 30000.0,
+        "payment_mode": "Bank Transfer",
+        "months_covered": [
+            "Current Month"
+        ],
+        "status": "Paid"
+    },
+    {
+        "student_id": "STU_003",
+        "student_name": "Deepak Kumar",
+        "payment_date": "2026-06-12",
+        "amount_paid": 30000.0,
+        "payment_mode": "Bank Transfer",
+        "months_covered": [
+            "Current Month"
+        ],
+        "status": "Paid"
+    },
+    {
+        "student_id": "STU_005",
+        "student_name": "Guarav Bisht",
+        "payment_date": "2026-06-17",
+        "amount_paid": 20000.0,
+        "payment_mode": "Bank Transfer",
+        "months_covered": [
+            "Current Month"
+        ],
+        "status": "Paid"
+    },
+    {
+        "student_id": "STU_004",
+        "student_name": "Shubham Gupta",
+        "payment_date": "2026-06-17",
+        "amount_paid": 20000.0,
+        "payment_mode": "Card",
+        "months_covered": [
+            "Current Month"
+        ],
+        "status": "Paid"
+    },
+    {
+        "student_id": "STU_005",
+        "student_name": "Guarav Bisht",
+        "payment_date": "2026-06-22",
+        "amount_paid": 15000.0,
+        "payment_mode": "UPI",
+        "months_covered": [
+            "Current Month"
+        ],
+        "status": "Paid"
+    },
+    {
+        "student_id": "STU_006",
+        "student_name": "Sahil Gupta",
+        "payment_date": "2026-06-22",
+        "amount_paid": 25000.0,
+        "payment_mode": "Bank Transfer",
+        "months_covered": [
+            "Current Month"
+        ],
+        "status": "Paid"
+    },
+    {
+        "student_id": "STU_003",
+        "student_name": "Abhijeet Singh",
+        "payment_date": "2026-06-25",
+        "amount_paid": 5000.0,
+        "payment_mode": "UPI",
+        "months_covered": [
+            "Current Month"
+        ],
+        "status": "Paid"
+    }
+]

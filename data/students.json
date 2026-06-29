@@ -1,0 +1,83 @@
+[
+    {
+        "name": "Anshul Bisht",
+        "phone": "8287406554",
+        "email": "bishtanshul064@gmail.com",
+        "course": "Python",
+        "batch": "1st",
+        "total_fee": "25000",
+        "address": "Najafgarh, New Delhi, 110043, India",
+        "id": "STU_001"
+    },
+    {
+        "name": "Deepak Kumar",
+        "phone": "9876543210",
+        "email": "deepak.kumar@gmail.com",
+        "course": "Python",
+        "batch": "1st",
+        "total_fee": "25000",
+        "address": "Bharat Vihar, Dwarka -14, New Delhi, India",
+        "id": "STU_002"
+    },
+    {
+        "name": "Abhijeet Singh",
+        "phone": "9784653210",
+        "email": "abhijeet@singh.com",
+        "course": "MERN Stack",
+        "batch": "2nd",
+        "total_fee": "35000",
+        "address": "Dwarka Sec-10, Dwarka, New Delhi",
+        "id": "STU_003"
+    },
+    {
+        "name": "Shubham Gupta",
+        "phone": "9630258741",
+        "email": "shubham@gupta.com",
+        "course": "Python",
+        "batch": "2nd",
+        "total_fee": "35000",
+        "address": "Arjun Park, Najafgarh, New Delhi, 110043",
+        "id": "STU_004"
+    },
+    {
+        "name": "Guarav Bisht",
+        "phone": "9654783210",
+        "email": "gaurav@bisht.com",
+        "course": "Python",
+        "batch": "1st",
+        "total_fee": "30000",
+        "address": "Gokul Puri, New Delhi, India",
+        "id": "STU_005"
+    },
+    {
+        "name": "Sahil Gupta",
+        "dob": "2002-06-17",
+        "gender": "Male",
+        "blood_group": "B+",
+        "aadhaar": "657424532105",
+        "phone": "9630147528",
+        "email": "sahil@gupta.com",
+        "address": "E-101, Nawada, Delhi - 43",
+        "course": "MERN Stack",
+        "batch": "2nd",
+        "roll_no": "25",
+        "admission_date": "2026-06-18",
+        "previous_school": "MBS School",
+        "qualification": "Btech",
+        "guardian_name": "Anshul",
+        "relation": "Father",
+        "guardian_phone": "9876302541",
+        "occupation": "Developer",
+        "total_fee": "50000",
+        "emi_amount": "10000",
+        "emi_frequency": "Monthly",
+        "due_day": "Monday",
+        "photo": "",
+        "signature": "",
+        "aadhaar_file": "",
+        "marksheet10": "",
+        "marksheet12": "",
+        "certificate": "",
+        "id": "STU_006"
+    }
+]
