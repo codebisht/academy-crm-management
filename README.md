@@ -8,11 +8,6 @@ This application provides a clean and user-friendly interface for educational in
 ## 🚀 Features
 
 * 🔐 Secure Login Authentication (bcrypt password hashing)
-* 👥 Role-Based Access
-
-  * Super Admin
-  * Admin
-  * Teacher
 * 📊 Dashboard with statistics and charts
 * 🎓 Student Admission Management
 * 💰 Fee Collection & Payment Records
@@ -21,7 +16,6 @@ This application provides a clean and user-friendly interface for educational in
 * ⚙️ Academy Settings
 * 🌙 Light/Dark Theme Support
 * 📁 Local JSON Database Storage
-* 🖥️ Desktop Application built with PySide6
 
 ---
 
